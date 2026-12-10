@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-from lms_backend.db import get_connection, load_table, connection_status
+from db import get_connection, load_table, connection_status
 
 st.set_page_config(page_title="Learnova LMS", page_icon="🎓", layout="wide")
 
